@@ -166,7 +166,7 @@ the story, keep it short.
 | lymedisease.org | 1 | story submission | patient voice | | | | |
 | coloradoticks.org | 1 | resource dir | local angle | | | | warm/local |
 | thelymespecialist.com | 6 | (internal) | verify bio link followed | | | | quick win |
-| lymeimmunotherapy.com | 6 | (internal) | advisory bio link | | | | quick win |
+| lymeimmunotherapy.com | 6 | (internal) | advisory bio link | 2026-12-09 | **LIVE** ✅ | Yes — **followed** (rel=noopener), → homepage; pending Semrush crawl | team.html advisory profile; repoint to /lyme-immunotherapy.html deferred |
 
 ---
 

@@ -63,16 +63,18 @@ _Last updated: 2026-11-24_
 **See `docs/off-page-growth-plan.md` for the full SEO+GEO strategy and the
 2026-09-29 data (57 Google clicks/92 days; but already cited in AI answers).**
 
-- [ ] **🔵 Reciprocal link from lymeimmunotherapy.com (Lyme Re-code) — top quick win.**
-      Ask Lyme Re-code to add a **followed** in-content link to
-      **https://alymelife.com/lyme-immunotherapy.html** from a relevant page
-      (e.g. their Treg/immunotherapy posts, or an advisory-board/partners page).
-      Why it's high-value: the 2026-09-30 GEO baseline shows lymeimmunotherapy.com
-      is *already cited by AI* for the Treg/immunotherapy prompts where our own
-      new page isn't yet — a link from them should lift it fastest. It's also a
-      warm ask (Christina is on their advisory board) and a genuine topical match.
-      Anchor: descriptive, e.g. "A Lyme Life's guide to Lyme immunotherapy."
-      Confirm it's `followed`, not `nofollow`. Log it in `docs/backlink-targets.md`.
+- [x] **🔵 Reciprocal link from lymeimmunotherapy.com (Lyme Re-code)** — ✅ **LIVE** (confirmed
+      2026-12-09). On https://www.lymeimmunotherapy.com/team.html, in Christina's
+      Clinical Advisory Board profile:
+      `<a href="https://www.alymelife.com/" rel="noopener">alymelife.com</a>`.
+      **It is FOLLOWED** — `rel="noopener"` is a browser-security attribute, not
+      `nofollow`, so it passes authority. ✅
+      - Points to the **homepage**, not `lyme-immunotherapy.html`. Repoint to the
+        money page is **deferred for now** (optional one-word ask to Lyme Re-code later).
+      - **Not yet in Semrush's backlink index** — pure crawl lag; expect it to register
+        in ~2–8 weeks. It's a legit followed link, so it will count once discovered.
+      - Bonus: thelymespecialist.com also carries a followed link on the same page.
+      First of the 2–4 quality links/month target — landed.
 - [ ] **Backlink outreach** — work `docs/backlink-targets.md`, top-down:
   - [ ] Tier 6 quick wins first — verify partner bio links (thelymespecialist.com,
         lymeimmunotherapy.com, the Mexico program) link to alymelife.com and are
