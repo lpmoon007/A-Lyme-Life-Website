@@ -37,6 +37,10 @@ _Last updated: 2026-11-24_
 - [x] **Re-upload the refreshed disavow (2,232 domains)** — ✅ submitted & validated
       2026-11-24 (Semrush backlinks export; +496 new spam since Oct 30). Replaced the
       Oct 30 file. Refresh again on the ~2-week GEO cadence.
+- [ ] **Re-upload the refreshed disavow (2,309 domains)** — regenerated 2026-12-09
+      from the new-links export (469 links, ALL ascore-0 spam, 0 legit; +77 new
+      domains since Nov 24). File ready at `docs/disavow-alymelife.txt`.
+      **Action: upload it in GSC → Disavow Links tool** (replaces the prior file).
       NOTE: a disavow is private to Google — it will NOT lower the Authority Score
       or backlink count that Semrush reports; it only stops the links hurting
       Google rankings.
