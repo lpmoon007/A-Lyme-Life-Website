@@ -135,6 +135,62 @@ Low-effort, high-certainty. Knock these out this week:
 
 ---
 
+## Roundups, listicles & "best of" lists (authority + AI-citation play)
+
+**Read this first — it changes how you should think about these.** Most industries
+chase "best X" listicles for the search traffic those pages pull. In Lyme, that
+traffic mostly **doesn't exist**: Semrush shows ~0 US monthly searches for
+*best lyme blogs*, *best lyme disease blogs*, *best lyme doctors*,
+*best lyme treatment centers*, and *lyme disease blog*. So **do not pursue these
+for referral traffic** — you'll be disappointed.
+
+Pursue them for **two other reasons**, both real:
+
+1. **Backlinks / domain authority.** Being listed on a curated "top Lyme
+   resources" page earns a relevant, often-followed link from the host domain —
+   the exact authority signal the buried money pages need (see bottom of this doc).
+2. **GEO / AI citations.** LLMs (ChatGPT, Perplexity, Google AI) lean on curated
+   "best X" lists when they answer prompts like *"what are good Lyme resources?"*
+   or *"best Lyme treatment centers."* Otterly already shows A Lyme Life getting
+   cited on a *"best treatment centers"* prompt — getting onto more of these lists
+   compounds that. **This is the listicle's real payoff for us.**
+
+> Bottom line: treat every item below as a link + AI-citation placement, not a
+> traffic source. Low effort / high certainty ones are marked **[do first]**.
+
+| # | Target | What it is | How to get listed | Priority |
+|---|---|---|---|---|
+| 1 | **Feedspot — "Top Lyme Disease Blogs"** (feedspot.com) | The canonical blog-roundup aggregator; a ranked directory of Lyme blogs with (typically followed) links out | Public submit form on Feedspot. Submit alymelife.com **plus** the Substack and YouTube channel as separate entries. Free. | **[do first]** — lowest effort, near-certain inclusion |
+| 2 | **The Mighty** (themighty.com) | High-authority patient-story platform with a Lyme topic hub; contributors get an author page + followed links back in bio/articles | Become a contributor (free sign-up), publish one of Christina's Chronicles essays, link the relevant alymelife.com page in the byline/bio | **[do first]** — high DA, repurposes content you already have |
+| 3 | **Healthline / Everyday Health / Verywell "Best Lyme Disease Blogs"** | High-DA health publishers that periodically publish curated Lyme-blog roundups | Find the current roundup, pitch the editor with Christina's credentials (Lyme Specialist, Lyme Re-code advisory board) + the patient-#1 story. Premium followed link. | Aspirational — big win if it lands |
+| 4 | **WEGO Health / Health Union Patient Leader Network** | Patient-advocate directory/network; advocates get a public profile that links out | Apply as a patient leader; complete the profile with the site link. Also nominate for their awards cycle. | Medium — profile link + credibility |
+| 5 | **Lyme nonprofit "recommended resources / blogs" lists** (GLA, LymeDisease.org, Bay Area Lyme, Project Lyme) | Curated resource pages maintained by the big orgs (overlaps Tier 1/2 outreach) | When you pitch these orgs (Tier 1/2), add a **specific** ask: "please add A Lyme Life to your recommended patient blogs/resources list." | Medium — compounds the Tier 1/2 outreach |
+| 6 | **Chronic-illness blogger roundups** (e.g. A Chronic Voice and individual Lyme/spoonie bloggers who post "my favorite Lyme blogs") | Peer bloggers who publish "blogs I recommend" posts and link-ups | Genuine peer outreach: comment, share their work, ask to be included / offer a reciprocal mention. Many run monthly link-ups you can join. | Medium — steady trickle of relevant links |
+| 7 | **AllTop Lyme + general blog directories** (alltop.com) | Topical aggregator directories | Submit the feed/site to the Lyme/health category | Low effort, modest value — do while doing Feedspot |
+| 8 | **"Best Lyme treatment centers / clinics" roundups** | Lists of Lyme clinics (hyperthermia Germany, Mexico immune-retraining, US LLMD centers) — **the ones AI cites** | Two angles: (a) where The Lyme Specialist / Lyme Re-code / the Germany & Mexico clinics appear, ask that A Lyme Life be cited as the patient-guide resource; (b) pitch your treatment guides (whole-body-hyperthermia pillar, lyme-immunotherapy) to the roundup author as the authoritative patient explainer. | **High — directly serves the #1 hyperthermia money priority + the proven AI-citation prompt** |
+| 9 | **Reddit / Facebook community resource wikis & pinned "resource" posts** | Community-maintained resource lists (r/Lyme wiki, FB group pinned posts) | Participate genuinely, suggest alymelife.com where it genuinely helps a question. Nofollow, but drives GEO signals, referral traffic, and discovery. | Low — relationship-dependent |
+
+**Submission pitch (reuse for #1–#6):**
+
+> Subject: A Lyme Life — patient resource for your [list name]
+>
+> Hi [name] — A Lyme Life is a patient-advocacy site run by Christina Carter, who
+> spent a decade navigating chronic Lyme with her whole family (her daughter was
+> patient #1 at a new immune-retraining program; she's on the Lyme Re-code clinical
+> advisory board and has been with The Lyme Specialist since 2018). We publish
+> plain-language guides on testing, treatment options, and the realities of chronic
+> Lyme. If you maintain a list of recommended Lyme blogs/resources, we'd be grateful
+> to be considered — here's the site: https://alymelife.com. Happy to send a short
+> blurb in whatever format you use. Thank you for the work you do for this community.
+
+**Verification note:** I can't live-crawl most of these from here (the sandbox
+blocks outbound requests to non-allowlisted hosts). The list is built from known,
+durable sources; **before spending real effort, confirm each one's current submit
+page / roundup URL exists** — or paste me a specific URL and I'll verify the link
+is followed and the submission path is open.
+
+---
+
 ## The outreach method (keep it simple)
 
 For each target: find the right contact (resource-page owner, blog editor,
