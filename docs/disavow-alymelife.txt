@@ -1,26 +1,27 @@
 # ---------------------------------------------------------------------------
 # A Lyme Life - Google disavow file  (SUBMIT-READY)
-# Refreshed 2026-11-24 from Semrush Backlink Analytics (backlinks export).
-# SUPERSEDES the 2026-10-30 version (1,736 domains).
+# Refreshed 2026-12-09 from Semrush Backlink Analytics (new-links export).
+# SUPERSEDES the 2026-11-24 version (2,232 domains).
 #
-# WHAT CHANGED: +496 new spam referring domains since Oct 30 (union kept the
-#   prior list). Total now 2,232 domains. The site remains under ongoing
-#   negative-SEO spam (link-farm .shop/.online/.store/.site/.xyz domains).
-#   Re-upload this file in Google Search Console (Disavow Links tool) - it
-#   REPLACES the prior file - and refresh it every ~2 weeks while the attack
-#   continues (see docs/monthly-maintenance.md).
+# WHAT CHANGED: +77 new spam referring domains since Nov 24 (the new-links
+#   export held 469 links, ALL Page-ascore 0 link-farm spam, 0 legitimate).
+#   Total now 2,309 domains. The site remains under ongoing negative-SEO
+#   spam. Re-upload in Google Search Console (Disavow Links tool) - it
+#   REPLACES the prior file - and refresh every ~2 weeks.
 #
-#   Whitelist kept OUT of this file (real links): bayarealyme.org,
-#   hometownstation.com, thelymespecialist.com, lymeimmunotherapy.com,
-#   globallymealliance.org, lifeonautismlane.com, alymelife.com.
+#   Whitelist kept OUT (real links): bayarealyme.org, hometownstation.com,
+#   thelymespecialist.com, lymeimmunotherapy.com, globallymealliance.org,
+#   lifeonautismlane.com, alymelife.com.
 #
-#   NOTE: a disavow is private to Google. It does NOT lower the backlink
-#   count or Authority Score that Semrush/other tools report - it only stops
-#   these links from hurting rankings in Google.
+#   NOTE: a disavow is private to Google - it does NOT lower the backlink
+#   count or Authority Score that Semrush reports; it only stops these
+#   links from hurting rankings in Google.
 # ---------------------------------------------------------------------------
+domain:007eaglegaze.online
 domain:1000.co.in
 domain:100ranking.com
 domain:100ranking.info
+domain:178seo.com
 domain:1seoservices.com
 domain:1seoservices.info
 domain:1stcallglasscare.com
@@ -76,6 +77,7 @@ domain:attracttraffic.space
 domain:australia-seo.com
 domain:australia-seo.link
 domain:australianwebdirectory.shop
+domain:authoritybacklinks.store
 domain:authoritylink.online
 domain:authorityrise.xyz
 domain:authoritytooltools.xyz
@@ -96,6 +98,7 @@ domain:automatedlinkbuildingtool.site
 domain:automatedlinkbuildingtool.space
 domain:automaticbacklinkcreator.store
 domain:automaticbacklinkcreator.website
+domain:automaticbacklinkgenerator.site
 domain:automaticbacklinkmaker.store
 domain:automaticbacklinksubmitter.store
 domain:automaticlinkbuilding.website
@@ -110,13 +113,17 @@ domain:backlinkanalysistool.space
 domain:backlinkanalytics.store
 domain:backlinkanalyzer.shop
 domain:backlinkanalyzer.store
+domain:backlinkanalyzer.website
 domain:backlinkanalyzerbulk.xyz
+domain:backlinkanalyzeronline.xyz
 domain:backlinkaudittool.online
 domain:backlinkautomation.site
 domain:backlinkautomationsoftware.space
+domain:backlinkautomationsoftware.store
 domain:backlinkbase.xyz
 domain:backlinkbuilder.site
 domain:backlinkbuilder.store
+domain:backlinkbuildertool.shop
 domain:backlinkbuildertool.website
 domain:backlinkbuilding.website
 domain:backlinkbuildingagency.website
@@ -155,6 +162,7 @@ domain:backlinkcheckertools.site
 domain:backlinkcompanies.shop
 domain:backlinkcompany.space
 domain:backlinkcountchecker.shop
+domain:backlinkcountchecker.space
 domain:backlinkcreation.site
 domain:backlinkcreationtool.site
 domain:backlinkcreatortool.website
@@ -224,6 +232,7 @@ domain:backlinksanalyzerapp.xyz
 domain:backlinksbank.com
 domain:backlinksboost.com
 domain:backlinksboost.link
+domain:backlinksbot.website
 domain:backlinksbuilder.site
 domain:backlinksbuilder.website
 domain:backlinkschecker.shop
@@ -242,6 +251,7 @@ domain:backlinkscheckerseo.store
 domain:backlinkscheckersite.site
 domain:backlinkscheckersite.website
 domain:backlinkscheckertool.shop
+domain:backlinkscompetitor.online
 domain:backlinkscompetitor.site
 domain:backlinkscountchecker.shop
 domain:backlinksearch.online
@@ -292,9 +302,11 @@ domain:backlinksseo.online
 domain:backlinksseochecker.online
 domain:backlinksseochecker.shop
 domain:backlinksseochecker.store
+domain:backlinkstatspro.xyz
 domain:backlinkstomysite.online
 domain:backlinkstomysite.space
 domain:backlinkstomysite.store
+domain:backlinkstoolonline.xyz
 domain:backlinkstores.info
 domain:backlinkstree.com
 domain:backlinksubmission.space
@@ -376,6 +388,7 @@ domain:bestseocheckerfree.website
 domain:bestseoranktracker.xyz
 domain:bestseosuite.com
 domain:bestserptool.xyz
+domain:bestwebchecker.xyz
 domain:bestwebnews.site
 domain:bestwebs123.site
 domain:bestwebs1234.site
@@ -480,6 +493,7 @@ domain:bulkpachecker.store
 domain:bulkpadachecker.online
 domain:bulkpadachecker.space
 domain:bulkpadachecker.store
+domain:bulkrankmonitor.xyz
 domain:bulkserpchecker.xyz
 domain:bulktraffic.online
 domain:bunero.shop
@@ -493,6 +507,7 @@ domain:buybacklinksservices.store
 domain:buybulkwebsitetraffic.website
 domain:buycheapbacklinks.site
 domain:buydofollow.store
+domain:buydofollowbacklinks.store
 domain:buyhighqualitybacklinks.site
 domain:buyhighqualitybacklinks.store
 domain:buyhighqualitytraffic.shop
@@ -512,6 +527,7 @@ domain:buysearchtraffic.online
 domain:buysearchtraffic.shop
 domain:buytrafficonline.space
 domain:buytraffictargeted.site
+domain:buytraffictomysite.online
 domain:buytraffictoyoursite.shop
 domain:buywebsitehits.website
 domain:buywebtrafficonline.online
@@ -541,6 +557,7 @@ domain:cheaptargetedtraffic.online
 domain:checkbacklinkchecker.shop
 domain:checkbacklinkchecker.space
 domain:checkbacklinks.website
+domain:checkcompetitortraffic.site
 domain:checkdaandpa.store
 domain:checkdapa.online
 domain:checkdapa.store
@@ -581,6 +598,7 @@ domain:citationbacklinks.site
 domain:citationbuilding.site
 domain:citationbuilding.website
 domain:citationlinks.shop
+domain:citationlinks.space
 domain:clifflisting.com
 domain:cmocheatsheets.com
 domain:co.com
@@ -711,6 +729,7 @@ domain:daorpachecker.store
 domain:dapabacklinkchecker.online
 domain:dapabacklinkchecker.shop
 domain:dapabacklinkchecker.site
+domain:dapabacklinkchecker.space
 domain:dapabulkchecker.shop
 domain:dapabulkchecker.space
 domain:dapabulkchecker.store
@@ -867,6 +886,7 @@ domain:domainrankchecker.store
 domain:domainrankingchecker.shop
 domain:domainrankingchecker.store
 domain:domainrankingchecker.website
+domain:domainranktrackerpro.xyz
 domain:domainrating.online
 domain:domainratingcheckerpro.xyz
 domain:domainratinglab.xyz
@@ -925,15 +945,20 @@ domain:dupurgeniefr.com
 domain:eachdirectory.xyz
 domain:easyauthoritytool.xyz
 domain:easybacklinkexplorer.xyz
+domain:easybacklinkfinder.xyz
 domain:easydachecker.xyz
+domain:easydomainauthority.xyz
 domain:easydomainchecker.xyz
+domain:easydomainscore.xyz
 domain:easygeoseotool.xyz
 domain:easylinkprofile.xyz
+domain:easyseometrics.xyz
 domain:ecommercelink.store
 domain:editorlinks.xyz
 domain:edubacklinks.space
 domain:effectivelinkbuilding.shop
 domain:egyptiandirectory.com
+domain:elaclinic.com
 domain:eliteseo.site
 domain:elitesmm.shop
 domain:emergencydentistinrichmondva.com
@@ -950,13 +975,17 @@ domain:externallinkchecker.store
 domain:externallinkchecker.website
 domain:externallinkschecker.online
 domain:externallinkschecker.store
+domain:externallinkschecker.website
 domain:extremeseotools.com
 domain:factmags.com
 domain:fashionclothingnews.com
 domain:fastaisearchtracker.xyz
+domain:fastaiseoaudit.xyz
 domain:fastbacklinktool.xyz
 domain:fastbacklinktracker.xyz
+domain:fastdomainchecker.xyz
 domain:fastdomainratingchecker.xyz
+domain:fastdrtool.xyz
 domain:fastlifesite.com
 domain:fastllmvisibility.xyz
 domain:fastranking.shop
@@ -989,6 +1018,7 @@ domain:forbesstories.com
 domain:fralto.shop
 domain:freeadtraffic.space
 domain:freeadtrafficsites.site
+domain:freeaisitechecker.xyz
 domain:freeaudittool.space
 domain:freebacklink.shop
 domain:freebacklinkaudit.xyz
@@ -1006,6 +1036,7 @@ domain:freebacklinkschecker.store
 domain:freebacklinksgenerator.site
 domain:freebacklinksgenerator.website
 domain:freebacklinkstool.website
+domain:freebacklinkstool.xyz
 domain:freebacklinksubmitter.space
 domain:freebacklinktool.shop
 domain:freebacklinktool.website
@@ -1034,6 +1065,7 @@ domain:freedofollowbacklinks.space
 domain:freedofollowbacklinks.website
 domain:freedomainlookup.xyz
 domain:freeinternettraffic.shop
+domain:freelinkreport.xyz
 domain:freelinktraffic.website
 domain:freeonlinedachecker.online
 domain:freeonlinedachecker.site
@@ -1082,6 +1114,7 @@ domain:freesocialmediatraffic.site
 domain:freetargetedtraffic.store
 domain:freetrafficreseller.shop
 domain:freetraffictool.store
+domain:freetraffictoyoursite.shop
 domain:freeurltraffic.space
 domain:freewebseochecker.shop
 domain:freewebsitechecker.online
@@ -1098,6 +1131,7 @@ domain:gaintraffic.site
 domain:gamerkun.com
 domain:gb.net
 domain:generatebacklinks.shop
+domain:generatebacklinksfree.online
 domain:generatehighqualitybacklinks.site
 domain:generateseobacklinks.store
 domain:generatewebsitebacklinks.shop
@@ -1143,6 +1177,7 @@ domain:goldbacklinks.link
 domain:goodbacklinkchecker.site
 domain:goodbacklinkchecker.store
 domain:goodbacklinkchecker.website
+domain:goodbacklinks.space
 domain:goooogla.com
 domain:greatseolinks.link
 domain:greenheartseo.com
@@ -1155,6 +1190,7 @@ domain:guestbacklink.com
 domain:guestbacklink.info
 domain:guestbacklink.link
 domain:guestpostlab.xyz
+domain:gumushaneescorton.shop
 domain:happyfamilystorecanada.online
 domain:hebagh.cv
 domain:highdabacklinks.site
@@ -1193,6 +1229,7 @@ domain:increaseonlinetraffic.site
 domain:increaseorganicsearch.online
 domain:increasetraffic.site
 domain:indexaward.com
+domain:indexingcheckertool.xyz
 domain:indexingcheckertools.xyz
 domain:indexstatuscheckertool.xyz
 domain:indexstatuscheckertools.xyz
@@ -1206,14 +1243,18 @@ domain:instantbacklinksgenerator.shop
 domain:instantbacklinksgenerator.store
 domain:instantbacklinkstracker.xyz
 domain:instantlinkgenerator.shop
+domain:instantlinkreport.xyz
+domain:instantpageanalyzer.xyz
 domain:instantsiteranktracker.xyz
 domain:instanttraffic.online
+domain:instanturlchecker.xyz
 domain:it.com
 domain:jackcardmsword.com
 domain:jobsapp.info
 domain:juaralaundry.com
 domain:juicelinks.xyz
 domain:kalio.shop
+domain:kanoseo.com
 domain:kernelpanicpodcast.com
 domain:keywordanalysis.space
 domain:keywordfinder.space
@@ -1225,6 +1266,7 @@ domain:keywordreport.online
 domain:keywordresearch.shop
 domain:keywordtool.shop
 domain:keywordtools.online
+domain:keywordtracking.shop
 domain:keywordtraffic.website
 domain:keywordtrends.space
 domain:keywordvolume.space
@@ -1270,6 +1312,7 @@ domain:linkgeneratorseo.site
 domain:linkgeneratorseo.space
 domain:linkgrowthlab.xyz
 domain:linkingdomainchecker.online
+domain:linkingdomainchecker.shop
 domain:linkingdomainchecker.site
 domain:linkingdomainchecker.store
 domain:linkingdomainchecker.website
@@ -1280,6 +1323,7 @@ domain:linkmarketingpro.com
 domain:linkmonitorfree.xyz
 domain:linkreport.online
 domain:linkreport.website
+domain:linkscheckerbulk.xyz
 domain:linkscheckerpro.xyz
 domain:linkseochecker.online
 domain:linkservices.website
@@ -1296,6 +1340,7 @@ domain:liveserpchecker.shop
 domain:llmranktracker.xyz
 domain:llmranktrackerpro.xyz
 domain:llmseotoollab.xyz
+domain:llmseotooltools.xyz
 domain:localbacklinks.site
 domain:localcitationbuilding.store
 domain:localcitationbuilding.website
@@ -1307,11 +1352,13 @@ domain:locallinkbuildingservice.site
 domain:localranking.site
 domain:localseobacklinks.space
 domain:localseochecker.store
+domain:localseocheckertools.xyz
 domain:localseolinkbuilding.store
 domain:localseolinkbuilding.website
 domain:localtraffic.shop
 domain:luminko.shop
 domain:lydiaroyrealestate.com
+domain:makebacklink.site
 domain:makebacklinks.online
 domain:makebacklinks.site
 domain:makebacklinks.store
@@ -1341,6 +1388,7 @@ domain:monthlytraffic.site
 domain:monthlytraffic.store
 domain:monthlyvisitors.website
 domain:moreorganictraffic.shop
+domain:mosttrafficsites.online
 domain:mp3fresh.net
 domain:multidachecker.online
 domain:multidachecker.space
@@ -1378,6 +1426,7 @@ domain:nitinenterprises.shop
 domain:nivira.shop
 domain:nuxlo.shop
 domain:offpageseo.online
+domain:oneclickbacklinkmaker.online
 domain:oneclickbacklinks.online
 domain:oneclickseochecker.store
 domain:oneclickseochecker.website
@@ -1420,6 +1469,7 @@ domain:onlineshoppingidea.com
 domain:onlinesitechecker.space
 domain:onlinetrafficsources.shop
 domain:onlinewebsitechecker.website
+domain:onlinewebsitereport.xyz
 domain:onlyhealthydeals.com
 domain:onvaxs.com
 domain:openbacklinkchecker.online
@@ -1427,6 +1477,7 @@ domain:openbacklinkchecker.website
 domain:optimizeflow.top
 domain:org.in
 domain:organic-seo-rank.shop
+domain:organicperformance.store
 domain:organicrankings.online
 domain:organicseogrowth.store
 domain:organictraffic.site
@@ -1452,6 +1503,7 @@ domain:pacheckeronline.online
 domain:pacheckeronline.shop
 domain:pacheckeronline.site
 domain:pacheckeronline.website
+domain:pacheckertool.online
 domain:pacheckertool.shop
 domain:pacheckertool.space
 domain:padabulkchecker.shop
@@ -1493,6 +1545,7 @@ domain:pagebacklinkschecker.website
 domain:pagedachecker.space
 domain:pagedachecker.store
 domain:pagerankchecker.shop
+domain:pagerankchecker.site
 domain:pagerankchecker.store
 domain:pageranking.online
 domain:pageranking.website
@@ -1502,6 +1555,7 @@ domain:pages.dev
 domain:pagesearch.net
 domain:pageseochecker.online
 domain:pageseochecker.store
+domain:pagetracking.shop
 domain:pagetrafficanalysis.shop
 domain:pagetrafficchecker.store
 domain:pagevisitors.store
@@ -1531,15 +1585,18 @@ domain:prepaidgiftbalance.online
 domain:preparation.co.in
 domain:primenewsartical.com
 domain:prlinkbuilding.store
+domain:prlinkbuilding.website
 domain:procycling.org
 domain:prodapachecker.xyz
 domain:productseochecker.store
 domain:productseochecker.website
 domain:professionallinkbuilding.site
 domain:profilebacklink.shop
+domain:profilebacklinks.space
 domain:profilecreation.online
 domain:profilecreation.shop
 domain:profilecreation.store
+domain:profilecreationwebsites.shop
 domain:profilecreationwebsites.site
 domain:profilecreationwebsites.space
 domain:profitsurgeseo.info
@@ -1561,8 +1618,11 @@ domain:qualitylink.space
 domain:qualitylinkbuilding.online
 domain:qualitylinkbuilding.site
 domain:qualitylinkbuilding.website
+domain:quantumquasarquint.online
 domain:queries.co.in
 domain:quero.party
+domain:quiblo.shop
+domain:quicklinkcounter.xyz
 domain:quicklinkreport.xyz
 domain:quicklinkschecker.xyz
 domain:quickseochecker.online
@@ -1621,6 +1681,7 @@ domain:rankreport.store
 domain:rankscalers.xyz
 domain:ranktracker.space
 domain:ranktrackeronline.xyz
+domain:ranktrackertool.xyz
 domain:rankwebsitechecker.site
 domain:rankwebsitechecker.space
 domain:rdxextremez.com
@@ -1660,6 +1721,7 @@ domain:seo-channel.com
 domain:seo-enterprise.info
 domain:seo-expert-1.info
 domain:seo-fail.com
+domain:seo-globallink.link
 domain:seo-growth-lab.shop
 domain:seo-rank-boost.shop
 domain:seo-revealed.club
@@ -1677,6 +1739,7 @@ domain:seoauditchecker.shop
 domain:seoauditchecker.site
 domain:seoauditchecker.space
 domain:seoauditchecker.store
+domain:seoauditcheckertool.shop
 domain:seoaudittool.site
 domain:seoaudittool.store
 domain:seobacklinkagency.online
@@ -1696,10 +1759,12 @@ domain:seobacklinkhome.link
 domain:seobacklinkhub.com
 domain:seobacklinkhub.info
 domain:seobacklinkmaker.online
+domain:seobacklinkmaker.store
 domain:seobacklinks.shop
 domain:seobacklinkschecker.online
 domain:seobacklinkschecker.site
 domain:seobacklinksgenerator.site
+domain:seobacklinksgenerator.website
 domain:seoblogchecker.online
 domain:seoblogchecker.site
 domain:seoboosthq.xyz
@@ -1765,6 +1830,7 @@ domain:seoinks.link
 domain:seoinsightspro.com
 domain:seol.store
 domain:seolink.store
+domain:seolinkbuildingagency.space
 domain:seolinkbuildingcompany.site
 domain:seolinkbuildingpackages.store
 domain:seolinkbuildingservices.shop
@@ -1781,9 +1847,11 @@ domain:seoninjalinkboost.site
 domain:seonix.agency
 domain:seoonlinechecker.website
 domain:seooptimizer.website
+domain:seoorganictraffic.shop
 domain:seopadachecker.online
 domain:seopadachecker.space
 domain:seopadachecker.store
+domain:seopadachecker.website
 domain:seopagechecker.online
 domain:seopagechecker.site
 domain:seopagechecker.space
@@ -1812,6 +1880,7 @@ domain:seorankingschecker.space
 domain:seorankingschecker.website
 domain:seorankkeywordly.site
 domain:seoranktrackerlab.xyz
+domain:seoreportapp.xyz
 domain:seoreportchecker.site
 domain:seoreportchecker.store
 domain:seoresultchecker.shop
@@ -1855,6 +1924,7 @@ domain:seourlchecker.website
 domain:seovisibility.online
 domain:seowebchecker.store
 domain:seowebchecker.website
+domain:seowebsiteaudit.store
 domain:seowebsitechecker.store
 domain:seowebsitechecker.website
 domain:seozens.com
@@ -1924,6 +1994,7 @@ domain:sitedachecker.space
 domain:sitedachecker.website
 domain:sitedapachecker.online
 domain:sitedapachecker.site
+domain:sitehealth.online
 domain:sitelinkchecker.store
 domain:sitemonitor.shop
 domain:sitepopularityranking.space
@@ -1938,6 +2009,7 @@ domain:sitescorelab.xyz
 domain:siteseo.site
 domain:siteseo.website
 domain:siteseochecker.online
+domain:siteseochecker.space
 domain:siteseochecker.website
 domain:siteseocheckerfree.online
 domain:siteseocheckerfree.shop
@@ -1945,6 +2017,8 @@ domain:siteseocheckerfree.site
 domain:siteseoscorechecker.shop
 domain:sitespeedseo.com
 domain:sitestatschecker.space
+domain:sitestatschecker.store
+domain:sitetracking.space
 domain:sitetraffic.online
 domain:sitetraffic.store
 domain:sitetrafficnumbers.space
@@ -2097,6 +2171,7 @@ domain:viewtraffictowebsite.store
 domain:viewwebtraffic.shop
 domain:vigorseo.info
 domain:viraltrafficboost.space
+domain:visitmysite.space
 domain:visitoranalytics.site
 domain:visitorcount.store
 domain:visitornumbers.website
@@ -2132,6 +2207,7 @@ domain:webrankchecker.website
 domain:webranking.website
 domain:webrankingchecker.shop
 domain:webrankingchecker.store
+domain:webrankingreport.website
 domain:webseochecker.site
 domain:webseochecker.website
 domain:webseodigital.com
