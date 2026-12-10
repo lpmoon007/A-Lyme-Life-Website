@@ -1,0 +1,13 @@
+# A Lyme Life — Apache overrides
+#
+# Serve the branded 404 page (404.html) instead of the bare default
+# "Not Found / Web Server at alymelife.com" Apache error document.
+# ErrorDocument keeps the real HTTP 404 status (good for SEO — no soft-404),
+# it just swaps the response body for our styled page.
+ErrorDocument 404 /404.html
+
+# Friendly pages for the other common errors too. 404.html is phrased for a
+# missing page but still gives a branded header, recovery links and a way back
+# home, which beats the raw Apache page.
+ErrorDocument 403 /404.html
+ErrorDocument 410 /404.html
