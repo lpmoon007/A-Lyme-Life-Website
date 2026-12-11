@@ -4,29 +4,25 @@ Running list of things that are **not** code changes (those ship as they're done
 These are operator/dashboard actions, off-site growth work, and deferred cleanups.
 Ordered by impact.
 
-_Last updated: 2026-11-24_
+_Last updated: 2026-12-11 — both 🔴 conversion blockers (booking availability, consult-form reCAPTCHA) now RESOLVED. Top remaining money-page lever: testimonials + Review/AggregateRating schema (needs Christina's quotes)._
 
 ---
 
 ## 🔴 Do now — conversion blocker
 
-- [ ] **Booking availability.** The HubSpot Meetings scheduler currently shows
-      *"no available times."* Even visitors who see the scheduler can't book.
-      1. Open the scheduler, click **"View next month"** — does **September**
-         show open slots?
-      2. If not: **HubSpot → Meetings → Christina's scheduling page →
-         Availability** — connect her calendar, set working hours/days, and
-         check the *minimum notice* + *rolling booking window* aren't blocking
-         everything.
-      This is the difference between a booking page that converts and one that
-      can't. Highest priority.
+- [x] **Booking availability** — ✅ **RESOLVED (verified 2026-12-11).** The
+      "Meet with Christina Carter" scheduler now shows open slots across multiple
+      days (e.g. Dec 15/16/18/22/23/25, 10:00am+ Mountain Time, 30-min Zoom). The
+      earlier *"no available times"* state is cleared — every money-page "Book a
+      Free Call" CTA now lands on a bookable page. Re-check after any calendar/
+      availability change.
 
-- [ ] **Turn OFF reCAPTCHA on the consult form.** HubSpot portal **246801121** →
-      Marketing → Forms → consult form `e48a5a7a-2fbe-477e-b056-1753d4804dcc` →
-      Options. Submissions fail with `FORM_HAS_RECAPTCHA_ENABLED`; the same GUID
-      powers the homepage consult form *and* book.html's message form, so both
-      silently fail. We shipped a one-click, pre-filled-email fallback so leads
-      aren't lost — but this is the real fix. Then send a test submit on book.html.
+- [x] **Turn OFF reCAPTCHA on the consult form** — ✅ confirmed OFF 2026-11-24
+      (HubSpot portal **246801121**, consult form `e48a5a7a-2fbe-477e-b056-1753d4804dcc`).
+      The same GUID powers the homepage consult form *and* book.html's message form.
+      A one-click, pre-filled-email fallback is also shipped as belt-and-suspenders.
+      ⚠️ Re-apply this (reCAPTCHA OFF) to any NEW HubSpot form the site posts to via
+      the Forms v3 API, or submits fail with `FORM_HAS_RECAPTCHA_ENABLED`.
 
 ## 🟡 Operator / dashboard tasks
 
