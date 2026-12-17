@@ -21,8 +21,8 @@ Leads/revenue come from the **hyperthermia treatment** pages. Anything with
 *hyperthermia* is a money page. Treat these as the highest-value surface:
 - `whole-body-hyperthermia-lyme.html`, `blog-germany.html`,
   `blog-extreme-vs-moderate-hyperthermia.html`, `blog-lyme-treatment-centers.html`,
-  `chronic-lyme-treatment.html`, `article.html` (hyperthermia pillar),
-  `hyperthermia-self-assessment.html`.
+  `chronic-lyme-treatment.html`, `hyperthermia-self-assessment.html`.
+  (`whole-body-hyperthermia-lyme.html` is the hyperthermia pillar.)
 - `app.js` injects money-page CTAs scoped by pathname (see the `MONEY` array).
 - Informational articles should carry a **funnel bridge** (contextual callout
   linking to a money page / the self-assessment) — marked `data-funnel-bridge`.
@@ -30,9 +30,8 @@ Leads/revenue come from the **hyperthermia treatment** pages. Anything with
 ## Golden rules (do not break these)
 1. **Static HTML only.** Match existing page structure exactly — copy the newest
    article as a template. Full template + JSON-LD requirements in `docs/handoff.md`.
-2. **`dist/` is a full mirror of root.** Historically every root file had a `dist/`
-   copy to keep in sync. Deploy is from **root**; confirm with the owner before
-   investing in the mirror. When in doubt, keep root authoritative.
+2. **Root is authoritative; there is no `dist/` mirror.** The old `dist/` copy
+   no longer exists in the repo (deploy also excludes it). Deploy is from **root**.
 3. **CSS/JS are minified in CI, not in the repo.** Always edit the readable source
    (`styles.css`, `pages.css`, `app.js`, `image-slot.js`, …). When you change one,
    **bump its `?v=` cache-buster** in the `<link>`/`<script>` tags across all pages.
@@ -40,8 +39,8 @@ Leads/revenue come from the **hyperthermia treatment** pages. Anything with
    serves cover + `blog.html` card + OG/Twitter/schema. NB: image **filenames are
    longer than page slugs** (e.g. page `blog-extreme-vs-moderate-hyperthermia.html`
    vs image `…-hyperthermia-lyme.webp`) — don't guess a URL from an image name.
-5. **Wire in every new article (4 steps):** `.post-card` in `blog.html`, `<url>` in
-   `sitemap.xml`, `<item>` in `feed.xml`, mirror to `dist/`.
+5. **Wire in every new article (3 steps):** `.post-card` in `blog.html`, `<url>` in
+   `sitemap.xml`, `<item>` in `feed.xml`.
 
 ## Deploy pipeline
 - Push to **`main`** → GitHub Actions (`.github/workflows/deploy.yml`) minifies
