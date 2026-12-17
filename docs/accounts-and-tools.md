@@ -24,10 +24,11 @@ are the connections to re-establish and the IDs to reuse. Last updated 2026-12-1
   - Honeypot `_gotcha` field; **reCAPTCHA is OFF** (it was causing failed submits).
   - The hyperthermia assessment sets the contact property
     `hyperthermia_assessment_result`.
-- **To isolate real leads:** build a Contact-based Active List "A Lyme Life — Real
-  Leads" in portal 246801121 (filter: filled out a site form OR first-page-seen
-  contains `alymelife.com`; exclude `ZZ-TEST`). Steps in
-  `lead-visibility-setup.md`.
+- **Lead lists (Active, built 2026-12-17):** "A Lyme Life — Real Leads"
+  (list ID **9**, any of the 5 site forms incl. the Meetings-link booking form
+  `b0d06f37-…`) and "A Lyme Life — Hot Leads (High Intent)" (list ID **11**,
+  assessment result known / consult / booked). Both exclude `belegendary.org` +
+  `alymelife.com`. Details in `lead-visibility-setup.md` Part D.
 
 ## Google Analytics 4
 - Property: **A Lyme Life** (confirm the exact property/measurement ID in GA4
