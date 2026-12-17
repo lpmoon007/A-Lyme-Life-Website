@@ -88,30 +88,33 @@ engagement, scroll depth and recordings against that number.
 
 ## Part D — HubSpot (portal 246801121): isolate real Lyme leads
 
-Create one **Active List** that is your single source of truth for "real Lyme
-leads," then watch it.
+✅ **Built 2026-12-17** (via the HubSpot connector). Both are **Active** contact
+lists — they update themselves; nothing to maintain.
 
-### D1. The list
+### D1. A Lyme Life — Real Leads — list ID **9**
+https://app-na2.hubspot.com/contacts/246801121/objectLists/9
 
-1. In the **246801121** portal: **CRM → Lists → Create list**.
-2. Type **Contact-based**, processing **Active** (auto-updates forever).
-3. Name it **`A Lyme Life — Real Leads`**.
-4. Filter group (OR logic — any one qualifies):
-   - **Form submission → has filled out → "Newsletter"** (form `d75e51fa-…`)
-   - **…or Consult / "Book a Free Call" form**
-   - **…or Guide form** (15 Questions guide)
-   - **…or Hyperthermia self-assessment form**
-   - *(Simplest equivalent if the above is fiddly: **First page seen → contains →
-     `alymelife.com`**.)*
-5. **AND NOT** a test contact: add an exclusion — **First name → doesn't contain
-   → `ZZ-TEST`** (and `Delete Me`).
-6. **Save**. The count is your real cumulative Lyme-lead number.
+- **In:** submitted ANY of the 5 site lead forms:
+  | Form (HubSpot name) | GUID |
+  |---|---|
+  | Newsletter Signup | `d75e51fa-f231-4ac5-873b-ac39e526bb3a` |
+  | Free Consultation Request (homepage + book.html) | `e48a5a7a-2fbe-477e-b056-1753d4804dcc` |
+  | Lyme Treatment Questions – Guide | `62476c3f-48f5-470b-adcf-d1ce5c7d4e2d` |
+  | Hyperthermia Self-Assessment | `ce2f201c-e79b-4388-b434-25e305e9b42a` |
+  | Meetings Link: christina-carter (booked a call) | `b0d06f37-b4e2-4f4d-9320-c88dc2f89e1d` |
+- **Excluded email domains:** `belegendary.org`, `alymelife.com` (internal/test
+  submissions). No `ZZ-TEST` / `Delete Me` contacts existed, so no name exclusion.
+- **Count at creation:** 9.
+- If the site ever posts to a **new** HubSpot form, add its GUID to this list's
+  filter (and turn reCAPTCHA OFF on the form — see `open-items.md`).
 
-### D2. A hotter sub-segment (high intent)
+### D2. A Lyme Life — Hot Leads (High Intent) — list ID **11**
+https://app-na2.hubspot.com/contacts/246801121/objectLists/11
 
-Clone the list and add: **`hyperthermia_assessment_result` is known**. Anyone on
-this list told you their candidacy — these are your warmest leads and worth a
-personal follow-up.
+- **In:** `hyperthermia_assessment_result` is known **OR** submitted Free
+  Consultation Request **OR** booked via the Meetings Link.
+- Same domain exclusions. **Count at creation:** 2.
+- These people told you their candidacy or asked to talk — personal follow-up.
 
 ### D3. See new leads per week
 
