@@ -14,7 +14,7 @@
 - **CSS:** two shared stylesheets — `styles.css` (global/site) and `pages.css` (article/interior). Per-page `<style>` blocks only for one-off tweaks (e.g. `.toc`, `.lead-note`, comparison tables).
 - **JS:** `app.js` (nav toggle, FAQ accordion, reveal-on-scroll, share buttons, search) and `image-slot.js` (the `<image-slot>` web component for drag-drop image placeholders).
 - **Fonts:** Google Fonts — Cormorant Garamond, Newsreader, Mulish, Hanken Grotesk, Sacramento.
-- **Forms:** Formspree (newsletter → `mkoajneb`; assessment → `xjgnbyye`). Honeypot `_gotcha` field; reCAPTCHA is OFF (was causing failed submissions).
+- **Forms:** HubSpot Forms v3 API (portal `246801121`), posted server-side from `app.js` to `https://api.hsforms.com/submissions/v3/integration/submit/246801121/<formGuid>` (newsletter GUID `d75e51fa-f231-4ac5-873b-ac39e526bb3a`). Honeypot `_gotcha` field; reCAPTCHA is OFF (was causing failed submissions). (Historical note: forms were on Formspree before the HubSpot migration.) See `docs/accounts-and-tools.md` for the full registry.
 - **A `dist/` folder mirrors the root** — every root file has a `dist/` copy. Keep them in sync on every change. **Deploy from root** (canonicals/sitemap/feed all point at root URLs; `dist/` is a local mirror only).
 
 ## Hosting & Deploy
