@@ -85,10 +85,11 @@ will show B2B team-building contacts — if you see those, you're in the wrong p
   voice, beating the big Lyme orgs. Not the bottleneck.
 - **The bottleneck is money-page traffic + conversion**, not AI visibility.
   Organic traffic to money pages is near-zero; real humans land on *informational*
-  pages, read ~1.2 pages, and leave. GA4 shows 0 conversions because the lead
-  events aren't marked as Key events yet.
+  pages, read ~1.2 pages, and leave. The 5 lead events were marked as GA4 Key
+  events on 2026-12-18 (property G-48TYF2Q2SS), so conversions count from then on.
 - **Priority stack:**
-  1. **Measurement:** mark GA4 key events + bot filters (`docs/lead-visibility-setup.md`).
+  1. **Measurement:** GA4 key events ✅ done 2026-12-18; GA4 bot filters still to do
+     (`docs/ga4-traffic-filters.md`).
   2. **Testimonials** on money pages — the biggest conversion lever. Pillar has
      Laura Wolford's quote (`data-testimonials` block); collect more with
      `docs/testimonial-request.md`. **Visible content only — no `Review` /

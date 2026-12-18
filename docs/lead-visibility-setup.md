@@ -22,6 +22,13 @@ Do all three and you'll have an honest weekly lead number.
 
 ## Part A — GA4: make conversions visible (biggest fix)
 
+✅ **Done 2026-12-18** — all 5 marked as key events in GA4 property
+**G-48TYF2Q2SS** (A Lyme Life); `purchase` left unmarked (site sells nothing).
+"No stream data detected" on `assessment_submit` / `generate_lead` at that point
+was genuine: HubSpot showed no assessment, consult or guide submissions in the
+prior 28 days (only 3 newsletter signups + one test booking). Key events count
+from the day they're marked, not retroactively.
+
 The site fires these five lead events already (confirmed in `app.js`). You just
 need to mark each as a **Key event** so GA4 counts them:
 
