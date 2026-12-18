@@ -11,3 +11,96 @@ ErrorDocument 404 /404.html
 # home, which beats the raw Apache page.
 ErrorDocument 403 /404.html
 ErrorDocument 410 /404.html
+
+
+# ============================================================
+# Everything below mirrors docs/nginx-directives.conf.
+# Those rules are meant to live in Plesk's nginx layer, but as of 2026-12-18 that
+# layer is NOT applying them (Apache serves directly: old URLs 404, no gzip, no
+# cache/security headers). Apache honours these, so they ship with every deploy.
+# Every block is wrapped in <IfModule> so a missing module can never 500 the site.
+# Keep this file and docs/nginx-directives.conf in step when adding a 301.
+# ============================================================
+
+# ---- 301 REDIRECTS (old WordPress URLs, retired pages) ----
+# Exact-match rules first; the prefix catch-alls (/category/, /author/, /it/,
+# /nl/) come last so the specific targets win. NE keeps "#story"/"#contact"
+# fragments intact.
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule ^article\.html$ https://alymelife.com/whole-body-hyperthermia-lyme.html [R=301,L,NE]
+RewriteRule ^what\-is\-whole\-body\-hyperthermia/?$ https://alymelife.com/whole-body-hyperthermia-lyme.html [R=301,L,NE]
+RewriteRule ^category/treatment/hyperthermia\-treatment/?$ https://alymelife.com/whole-body-hyperthermia-lyme.html [R=301,L,NE]
+RewriteRule ^1a\-hyperthermia\-3\-things\-im\-glad\-i\-did\-for\-germany/?$ https://alymelife.com/blog-germany.html [R=301,L,NE]
+RewriteRule ^whole\-body\-hyperthermia\-for\-lyme\-disease\-treatment\-was\-it\-worth\-the\-money/?$ https://alymelife.com/blog-cost.html [R=301,L,NE]
+RewriteRule ^is\-hyperthermia\-right\-for\-me\.html$ https://alymelife.com/hyperthermia-self-assessment.html [R=301,L,NE]
+RewriteRule ^is\-hyperthermia\-right\-for\-me\-print\-1nh7xez\.html$ https://alymelife.com/hyperthermia-self-assessment.html [R=301,L,NE]
+RewriteRule ^category/treatment/wiegman\-protocol/?$ https://alymelife.com/blog-wiegman-protocol.html [R=301,L,NE]
+RewriteRule ^does\-disulfiram\-work\-to\-treat\-lyme\-disease\-and\-what\-is\-azlocillin/?$ https://alymelife.com/blog-disulfiram-azlocillin.html [R=301,L,NE]
+RewriteRule ^dose\-1\-minocycline\-will\-wiegman\-protocol/?$ https://alymelife.com/blog-wiegman-protocol.html [R=301,L,NE]
+RewriteRule ^dose\-2\-will\-wiegman\-protocol/?$ https://alymelife.com/blog-wiegman-protocol.html [R=301,L,NE]
+RewriteRule ^dose\-3\-wiegman\-protocol/?$ https://alymelife.com/blog-wiegman-protocol.html [R=301,L,NE]
+RewriteRule ^author/ccarter/?$ https://alymelife.com/christina-carter.html [R=301,L,NE]
+RewriteRule ^about\-lyme\-life/christinas\-story/?$ https://alymelife.com/index.html#story [R=301,L,NE]
+RewriteRule ^first\-post\-treatment\-hike/?$ https://alymelife.com/index.html#story [R=301,L,NE]
+RewriteRule ^the\-fight\-for\-boy\-wonder/?$ https://alymelife.com/videos.html [R=301,L,NE]
+RewriteRule ^need\-funds\-for\-treatment/?$ https://alymelife.com/blog-treatment-funding.html [R=301,L,NE]
+RewriteRule ^lyme\-treatment\-funding\-for\-your\-child/?$ https://alymelife.com/blog-treatment-funding.html [R=301,L,NE]
+RewriteRule ^sanoviv\-day\-1\-morning\-review\-dark\-field/?$ https://alymelife.com/blog-sanoviv-review.html [R=301,L,NE]
+RewriteRule ^sanoviv\-stem\-cell\-1/?$ https://alymelife.com/blog-sanoviv-review.html [R=301,L,NE]
+RewriteRule ^sanoviv\-friday\-update/?$ https://alymelife.com/blog-sanoviv-review.html [R=301,L,NE]
+RewriteRule ^category/sanoviv/?$ https://alymelife.com/blog-sanoviv-review.html [R=301,L,NE]
+RewriteRule ^category/treatment/recovery/?$ https://alymelife.com/treg-therapy.html [R=301,L,NE]
+RewriteRule ^cooking\-with\-lyme\-disease/?$ https://alymelife.com/blog-lyme-diet.html [R=301,L,NE]
+RewriteRule ^1\-french\-onion\-soup/?$ https://alymelife.com/blog-lyme-diet.html [R=301,L,NE]
+RewriteRule ^welcome\-to\-what\-the\-fk\-do\-i\-make\-for\-dinner/?$ https://alymelife.com/blog-lyme-diet.html [R=301,L,NE]
+RewriteRule ^category/food\-nutrition/?$ https://alymelife.com/blog-lyme-diet.html [R=301,L,NE]
+RewriteRule ^new\-lyme\-test\-available/?$ https://alymelife.com/blog-lyme-testing.html [R=301,L,NE]
+RewriteRule ^category/treatment/testing\-for\-lyme/?$ https://alymelife.com/blog-lyme-testing.html [R=301,L,NE]
+RewriteRule ^natural\-remedies\-for\-lyme\-disease/?$ https://alymelife.com/blog-natural-remedies.html [R=301,L,NE]
+RewriteRule ^bryan\-rosners\-experience\-with\-rife\-machines/?$ https://alymelife.com/blog-alternative-therapies.html [R=301,L,NE]
+RewriteRule ^intravenous\-light\-therapy\-for\-lyme/?$ https://alymelife.com/blog-alternative-therapies.html [R=301,L,NE]
+RewriteRule ^21st\-century\-lyme\-treatment/?$ https://alymelife.com/chronic-lyme-treatment.html [R=301,L,NE]
+RewriteRule ^three\-current\-lyme\-trends/?$ https://alymelife.com/blog-lyme-recovery-timeline.html [R=301,L,NE]
+RewriteRule ^amandas\-lyme\-disease\-story\-from\-a\-wheelchair\-to\-walking/?$ https://alymelife.com/blog.html [R=301,L,NE]
+RewriteRule ^gigi\-hadid\-tearfully\-addresses\-her\-familys\-battle\-with\-lyme\-disease\-on\-masterchef/?$ https://alymelife.com/blog.html [R=301,L,NE]
+RewriteRule ^the\-spoon\-theory/?$ https://alymelife.com/videos.html [R=301,L,NE]
+RewriteRule ^category/chris\-sez/?$ https://alymelife.com/blog.html [R=301,L,NE]
+RewriteRule ^contact/?$ https://alymelife.com/index.html#contact [R=301,L,NE]
+RewriteRule ^page/2/?$ https://alymelife.com/blog.html [R=301,L,NE]
+RewriteRule ^category/treatment/ https://alymelife.com/whole-body-hyperthermia-lyme.html [R=301,L,NE]
+RewriteRule ^category/ https://alymelife.com/blog.html [R=301,L,NE]
+RewriteRule ^author/ https://alymelife.com/christina-carter.html [R=301,L,NE]
+RewriteRule ^about\.html$ https://alymelife.com/christina-carter.html [R=301,L,NE]
+RewriteRule ^it/ https://alymelife.com/blog.html [R=301,L,NE]
+RewriteRule ^nl/ https://alymelife.com/blog.html [R=301,L,NE]
+</IfModule>
+
+# ---- GZIP COMPRESSION ----
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/css text/xml application/xml application/rss+xml application/json application/javascript application/x-javascript text/javascript image/svg+xml application/manifest+json
+  <IfModule mod_headers.c>
+    Header append Vary Accept-Encoding
+  </IfModule>
+</IfModule>
+
+# ---- SECURITY HEADERS ----
+<IfModule mod_headers.c>
+  Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+</IfModule>
+
+# ---- BROWSER CACHING ----
+# CSS/JS carry ?v= cache-busters, so long immutable caching is safe. HTML is
+# left uncached so content edits show up immediately.
+<IfModule mod_headers.c>
+  <FilesMatch "\.(css|js|woff2?|ttf|otf|eot)$">
+    Header set Cache-Control "public, max-age=2592000, immutable"
+  </FilesMatch>
+  <FilesMatch "\.(png|jpe?g|gif|webp|svg|ico|avif)$">
+    Header set Cache-Control "public, max-age=5184000, immutable"
+  </FilesMatch>
+</IfModule>

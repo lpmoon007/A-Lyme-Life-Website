@@ -26,6 +26,14 @@ _Last updated: 2026-12-11 — both 🔴 conversion blockers (booking availabilit
 
 ## 🟡 Operator / dashboard tasks
 
+- [x] **Plesk nginx rules weren't live — moved to `.htaccess`** — ✅ 2026-12-18.
+      Live check found all 46 old-URL 301s returning 404, a stale indexable
+      `/article.html` duplicating the hyperthermia pillar, and no gzip / cache /
+      HSTS / security headers. Same rules now ship in root `.htaccess` (tested on
+      local Apache 2.4, all 46 redirects match). Optional: ask the host why the
+      Plesk nginx directives aren't applying; if they're re-enabled, headers may
+      appear twice (harmless) — then drop one copy.
+
 - [x] **Submit the disavow file** — ✅ submitted 2026-10-02 (258-domain version).
 - [x] **Re-submit the disavow file (1,736 domains)** — ✅ submitted 2026-10-30.
       Ongoing negative-SEO spam had ballooned the junk-domain count ~7× since Oct 2.
