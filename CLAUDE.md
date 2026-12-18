@@ -48,8 +48,9 @@ Leads/revenue come from the **hyperthermia treatment** pages. Anything with
   `CLAUDE.md`, `.gitignore` are paths-ignored** — docs-only changes do NOT deploy.
 - **`.htaccess` DOES deploy** (it's not in the rsync excludes). It wires branded
   error pages: `ErrorDocument 404/403/410 /404.html`.
-- nginx redirects/headers/gzip/caching live in **Plesk**, not the repo
-  (`docs/nginx-directives.conf` is a reference copy). Add 301s there on URL changes.
+- **301 redirects, gzip, caching and security headers live in `.htaccess`.** The
+  Plesk nginx block (`docs/nginx-directives.conf`) was found NOT applying
+  (2026-12-18), so the same rules were moved to `.htaccess`. Add new 301s there.
 - Host: GoDaddy managed Linux VPS + Plesk. Web root
   `/var/www/vhosts/alymelife.com/httpdocs`. SSH user `ccarter`.
 - Deploy needs 5 GitHub repo secrets (`DEPLOY_SSH_KEY`, `DEPLOY_SSH_HOST`,
@@ -88,9 +89,11 @@ will show B2B team-building contacts — if you see those, you're in the wrong p
   events aren't marked as Key events yet.
 - **Priority stack:**
   1. **Measurement:** mark GA4 key events + bot filters (`docs/lead-visibility-setup.md`).
-  2. **Testimonials + `Review`/`AggregateRating` star schema** on money pages — the
-     single biggest untouched conversion lever (needs Christina's patient quotes +
-     permission).
+  2. **Testimonials** on money pages — the biggest conversion lever. Pillar has
+     Laura Wolford's quote (`data-testimonials` block); collect more with
+     `docs/testimonial-request.md`. **Visible content only — no `Review` /
+     `AggregateRating` schema** (self-serving reviews get no stars and risk a
+     manual action).
   3. **Funnel bridges** from informational → money pages (ongoing; `data-funnel-bridge`).
   4. **Feed money pages** with top-of-funnel traffic.
 - Live punch list: `docs/open-items.md`. Growth backlog: `docs/backlog.md`.
