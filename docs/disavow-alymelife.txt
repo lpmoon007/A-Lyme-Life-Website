@@ -1,13 +1,16 @@
 # ---------------------------------------------------------------------------
 # A Lyme Life - Google disavow file  (SUBMIT-READY)
-# Refreshed 2026-12-09 from Semrush Backlink Analytics (new-links export).
-# SUPERSEDES the 2026-11-24 version (2,232 domains).
+# Refreshed 2026-12-18 from Semrush Backlink Analytics (100 newest referring
+# domains by first-seen, reaching back to Nov 22 - covers the whole window
+# since the last refresh).
+# SUPERSEDES the 2026-12-09 version (2,309 domains).
 #
-# WHAT CHANGED: +77 new spam referring domains since Nov 24 (the new-links
-#   export held 469 links, ALL Page-ascore 0 link-farm spam, 0 legitimate).
-#   Total now 2,309 domains. The site remains under ongoing negative-SEO
-#   spam. Re-upload in Google Search Console (Disavow Links tool) - it
-#   REPLACES the prior file - and refresh every ~2 weeks.
+# WHAT CHANGED: +9 new spam referring domains (8 first seen Dec 11-16, plus
+#   backlink-catalog.online, first seen Dec 3 but missed by the Dec 9 export).
+#   All Authority Score 2 link-farm / "SEO tool" / escort spam, 0 legitimate.
+#   Total now 2,318 domains. Spam inflow has slowed (~9 in 9 days vs
+#   +77 in the prior 2 weeks). Re-upload in Google Search Console (Disavow
+#   Links tool) - it REPLACES the prior file - and refresh every ~2 weeks.
 #
 #   Whitelist kept OUT (real links): bayarealyme.org, hometownstation.com,
 #   thelymespecialist.com, lymeimmunotherapy.com, globallymealliance.org,
@@ -103,6 +106,7 @@ domain:automaticbacklinkmaker.store
 domain:automaticbacklinksubmitter.store
 domain:automaticlinkbuilding.website
 domain:backlingchecker.store
+domain:backlink-catalog.online
 domain:backlinkagency.site
 domain:backlinkagency.space
 domain:backlinkanalysis.site
@@ -116,6 +120,7 @@ domain:backlinkanalyzer.store
 domain:backlinkanalyzer.website
 domain:backlinkanalyzerbulk.xyz
 domain:backlinkanalyzeronline.xyz
+domain:backlinkanalyzertools.xyz
 domain:backlinkaudittool.online
 domain:backlinkautomation.site
 domain:backlinkautomationsoftware.space
@@ -1017,6 +1022,7 @@ domain:florta.shop
 domain:forbesstories.com
 domain:fralto.shop
 domain:freeadtraffic.space
+domain:freeadtrafficsites.online
 domain:freeadtrafficsites.site
 domain:freeaisitechecker.xyz
 domain:freeaudittool.space
@@ -1149,6 +1155,7 @@ domain:getmoreviewsonblog.site
 domain:getmorevisitors.space
 domain:getonline.co.in
 domain:getpagerank.site
+domain:getqualitybacklinks.site
 domain:getqualitybacklinks.store
 domain:getqualitybacklinks.website
 domain:getranked.site
@@ -1270,6 +1277,7 @@ domain:keywordtracking.shop
 domain:keywordtraffic.website
 domain:keywordtrends.space
 domain:keywordvolume.space
+domain:kirklareliescorton.shop
 domain:kkinsider.com
 domain:knows.monster
 domain:knows.sbs
@@ -1277,6 +1285,7 @@ domain:krito.shop
 domain:largeseotools.com
 domain:learnnationwide.com
 domain:lentio.shop
+domain:liftmyseo.com
 domain:linkanalyzer.store
 domain:linkaudit.store
 domain:linkbacklinkchecker.online
@@ -2005,6 +2014,7 @@ domain:siterank.store
 domain:siterankingchecker.online
 domain:siterankingchecker.space
 domain:siteranktrackertool.xyz
+domain:sitescorebulk.xyz
 domain:sitescorelab.xyz
 domain:siteseo.site
 domain:siteseo.website
@@ -2131,6 +2141,7 @@ domain:uk.com
 domain:uk.net
 domain:ultraseotools.link
 domain:uncledspizza.com
+domain:uniquevisitors.online
 domain:upseorank.com
 domain:upseorank.link
 domain:urlanalytics.online
@@ -2306,6 +2317,7 @@ domain:webtrafficgurus.shop
 domain:webtrafficoptimization.shop
 domain:webtrafficseo.site
 domain:webtraffictoawebsite.shop
+domain:webvisitoranalytics.site
 domain:webvisitorcounter.website
 domain:webvisits.online
 domain:webworthchecker.cv

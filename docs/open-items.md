@@ -47,6 +47,11 @@ _Last updated: 2026-12-11 — both 🔴 conversion blockers (booking availabilit
       NOTE: a disavow is private to Google — it will NOT lower the Authority Score
       or backlink count that Semrush reports; it only stops the links hurting
       Google rankings.
+- [ ] **Re-upload the refreshed disavow (2,318 domains)** — file regenerated
+      2026-12-18 (+9 new spam domains since Dec 9, all AS-2 link-farm/escort spam,
+      0 legit; inflow slowing). **Upload `docs/disavow-alymelife.txt` in GSC →
+      Disavow Links tool** (replaces the Dec 9 file), then tick this. Next refresh
+      ~Jan 1.
 - [ ] **GA4 bot + internal-traffic filters** — apply `docs/ga4-traffic-filters.md`.
       Reports stay noisy (Urumqi/Singapore bots) until this is done.
 - [ ] **Clarity bot filtering** — same idea, in the Clarity dashboard.
