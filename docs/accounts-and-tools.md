@@ -31,15 +31,16 @@ are the connections to re-establish and the IDs to reuse. Last updated 2026-12-1
   `alymelife.com`. Details in `lead-visibility-setup.md` Part D.
 
 ## Google Analytics 4
-- Property: **A Lyme Life** (confirm the exact property/measurement ID in GA4
-  Admin on the new account).
+- Property: **A Lyme Life**, measurement ID **`G-48TYF2Q2SS`** (on every page).
 - **Events the site already fires** (in `app.js`): `generate_lead`,
   `cta_book_call`, `newsletter_signup`, `assessment_submit`, `book_call_scheduled`,
   plus `image_zoom`, `scroll_depth`, `share`.
-- ⚠️ **These are NOT marked as Key events**, so GA4 reports **0 conversions.** First
-  task on any new analytics setup: Admin → Data display → **Key events** → add
-  `book_call_scheduled`, `generate_lead`, `cta_book_call`, `newsletter_signup`,
-  `assessment_submit` (exact names). See `lead-visibility-setup.md`.
+- ✅ **Done 2026-12-18** — all 5 marked as key events in GA4 property
+  **G-48TYF2Q2SS** (A Lyme Life); `purchase` left unmarked (site sells nothing).
+  "No stream data detected" on `assessment_submit` / `generate_lead` at that point
+  was genuine: HubSpot showed no assessment, consult or guide submissions in the
+  prior 28 days (only 3 newsletter signups + one test booking). Key events count
+  from the day they're marked, not retroactively.
 - **Bots land in the "Direct" channel** (very low engagement). Read the
   **Organic Search** channel row for real-human behavior. Permanent filter steps
   in `ga4-traffic-filters.md`.
@@ -97,7 +98,7 @@ When standing up the dedicated A Lyme Life account, reconnect each of these
 - [ ] **GitHub Actions secrets** present on the repo (all 5) — only needed if the
       repo itself moved orgs.
 - [ ] **HubSpot** connector/login → portal **246801121** (verify by ID, not name).
-- [ ] **GA4** access to the A Lyme Life property; then mark the 5 Key events.
+- [x] **GA4** access to the A Lyme Life property; 5 Key events marked (2026-12-18).
 - [ ] **Microsoft Clarity** access to the A Lyme Life project.
 - [ ] **Otterly** workspace/report access (IDs above).
 - [ ] **Semrush** access for `alymelife.com`.
