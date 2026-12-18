@@ -153,6 +153,12 @@ _Last updated: 2026-12-11 — both 🔴 conversion blockers (booking availabilit
 
 ## ✅ Done (recent, for reference)
 
+- **Funnel bridges, round 2 (2026-12-18)** — `data-funnel-bridge` callouts → hyperthermia
+  guide + 5-min assessment on the 9 informational pages Semrush shows ranking (symptoms,
+  rash, supplements, find-a-doctor, herbal protocols, LDN, ArminLabs vs IGeneX, testing,
+  brain fog); copy tailored per page (rash/symptoms tell early-stage readers to see a doctor
+  first). Bridge button now wraps on mobile (was overflowing the card) across all 18 bridges.
+
 - **GEO content diversification pass (Nov 2026)** — 8 citation-ready long-tail FAQs
   (visible + FAQPage schema) across the hyperthermia money cluster (pillar ×4, Wiegman,
   Germany, cost, herbal), aimed at ChatGPT/Perplexity; per-engine tracking added to the
