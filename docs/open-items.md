@@ -26,6 +26,11 @@ _Last updated: 2026-12-11 — both 🔴 conversion blockers (booking availabilit
 
 ## 🟡 Operator / dashboard tasks
 
+- [ ] **Collect 2–3 more testimonials (Christina)** — pillar now shows Laura
+      Wolford's quote (shipped 2026-12-18). Send the email in
+      `docs/testimonial-request.md`; get the quote, the naming choice, and written
+      permission. Then hand them over and they go into the `data-testimonials` block.
+
 - [x] **Plesk nginx rules weren't live — moved to `.htaccess`** — ✅ 2026-12-18.
       Live check found all 46 old-URL 301s returning 404, a stale indexable
       `/article.html` duplicating the hyperthermia pillar, and no gzip / cache /
