@@ -24,8 +24,10 @@ are the connections to re-establish and the IDs to reuse. Last updated 2026-12-1
   - Honeypot `_gotcha` field; **reCAPTCHA is OFF** (it was causing failed submits).
   - The hyperthermia assessment sets the contact property
     `hyperthermia_assessment_result`.
-- **Source attribution (added 2026-12-28):** every page with GA4 also loads the
-  HubSpot tracking code (`js-na2.hs-scripts.com/246801121.js`, `hs-script-loader`),
+- **Source attribution (added 2026-12-28):** `consent.js` (first script in every
+  page's `<head>`) loads the HubSpot tracking code (`js-na2.hs-scripts.com/246801121.js`)
+  — for UK/EU visitors (browser time zone `Europe/*`) only after they Accept the
+  cookie banner; it also sets GA4 Consent Mode and Clarity `consentv2` defaults.
   and `app.js` sends the `hubspotutk` cookie as `context.hutk` on each Forms API
   submit. Before this, every lead's Original Source was "Direct traffic" (Forms
   API with no hutk). The Meetings embed on `book.html` picks up the same cookie.

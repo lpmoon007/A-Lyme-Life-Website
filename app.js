@@ -13,8 +13,8 @@ document.documentElement.classList.add('js-anim');
    First name field (optional). Rejects on non-2xx so the caller shows the
    real fallback instead of a false success.
    ============================================================ */
-/* HubSpot source attribution. The tracking code (hs-script-loader in each
-   page's <head>) sets the hubspotutk cookie and records how the visitor
+/* HubSpot source attribution. The tracking code (loaded by consent.js;
+   UK/EU visitors only after they accept cookies) sets the hubspotutk cookie and records how the visitor
    arrived (organic search, referral, social, AI tool...). Passing that cookie
    as context.hutk ties the Forms API submission to the visitor, so HubSpot's
    Original Source shows the real channel instead of "Direct traffic".
