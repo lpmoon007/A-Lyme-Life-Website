@@ -13,6 +13,30 @@ document.documentElement.classList.add('js-anim');
    First name field (optional). Rejects on non-2xx so the caller shows the
    real fallback instead of a false success.
    ============================================================ */
+/* HubSpot source attribution. The tracking code (hs-script-loader in each
+   page's <head>) sets the hubspotutk cookie and records how the visitor
+   arrived (organic search, referral, social, AI tool...). Passing that cookie
+   as context.hutk ties the Forms API submission to the visitor, so HubSpot's
+   Original Source shows the real channel instead of "Direct traffic".
+   Without the cookie (blocked script, first paint) the submit still works. */
+function alymelifeHubSpotContext() {
+  var ctx = { pageUri: location.href, pageName: document.title };
+  var m = document.cookie.match(/(?:^|;\s*)hubspotutk=([^;]+)/);
+  if (m) ctx.hutk = decodeURIComponent(m[1]);
+  return ctx;
+}
+
+/* The site's forms already post to HubSpot through the Forms API below, so
+   tell the tracking code's "collected forms" feature to skip them; otherwise a
+   lead could be recorded twice. (Also turn off non-HubSpot form collection in
+   HubSpot settings; this attribute is the belt to that braces.) */
+function alymelifeMarkFormsNoCollect() {
+  var fs = document.querySelectorAll('form');
+  for (var i = 0; i < fs.length; i++) fs[i].setAttribute('data-hs-do-not-collect', 'true');
+}
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', alymelifeMarkFormsNoCollect);
+else alymelifeMarkFormsNoCollect();
+
 function alymelifeHubSpotSubmit(email, firstname) {
   var fields = [{ name: 'email', value: (email || '').trim() }];
   if (firstname && firstname.trim()) fields.push({ name: 'firstname', value: firstname.trim() });
@@ -21,7 +45,7 @@ function alymelifeHubSpotSubmit(email, firstname) {
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({
       fields: fields,
-      context: { pageUri: location.href, pageName: document.title }
+      context: alymelifeHubSpotContext()
     })
   }).then(function (r) { if (!r.ok) throw new Error('HubSpot ' + r.status); return r; });
 }
@@ -34,7 +58,7 @@ function alymelifeHubSpotPost(formGuid, fields) {
   return fetch('https://api.hsforms.com/submissions/v3/integration/submit/246801121/' + formGuid, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ fields: fields, context: { pageUri: location.href, pageName: document.title } })
+    body: JSON.stringify({ fields: fields, context: alymelifeHubSpotContext() })
   }).then(function (r) { if (!r.ok) throw new Error('HubSpot ' + r.status); return r; });
 }
 
