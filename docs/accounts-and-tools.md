@@ -24,6 +24,15 @@ are the connections to re-establish and the IDs to reuse. Last updated 2026-12-1
   - Honeypot `_gotcha` field; **reCAPTCHA is OFF** (it was causing failed submits).
   - The hyperthermia assessment sets the contact property
     `hyperthermia_assessment_result`.
+- **Source attribution (added 2026-12-28):** every page with GA4 also loads the
+  HubSpot tracking code (`js-na2.hs-scripts.com/246801121.js`, `hs-script-loader`),
+  and `app.js` sends the `hubspotutk` cookie as `context.hutk` on each Forms API
+  submit. Before this, every lead's Original Source was "Direct traffic" (Forms
+  API with no hutk). The Meetings embed on `book.html` picks up the same cookie.
+  `app.js` marks the site's forms `data-hs-do-not-collect` so HubSpot's
+  "collected forms" doesn't record them a second time; also keep non-HubSpot
+  form collection OFF in HubSpot settings. Contacts created before 2026-12-28
+  stay "Direct".
 - **Lead lists (Active, built 2026-12-17):** "A Lyme Life — Real Leads"
   (list ID **9**, any of the 5 site forms incl. the Meetings-link booking form
   `b0d06f37-…`) and "A Lyme Life — Hot Leads (High Intent)" (list ID **11**,
