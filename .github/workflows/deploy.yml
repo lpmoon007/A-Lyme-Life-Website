@@ -57,7 +57,7 @@ jobs:
             chmod 644 "$f"   # mktemp makes 600; nginx must be able to read it
             echo "minified $f"
           done
-          for f in app.js image-slot.js doc-page.js yt-embed.js; do
+          for f in app.js consent.js image-slot.js doc-page.js yt-embed.js; do
             [ -f "$f" ] || continue
             # Temp keeps a .js extension so `node --check` recognizes the format.
             tmp="$(mktemp --suffix=.js)"
@@ -147,7 +147,7 @@ jobs:
              && find . -type f -exec chmod 644 {} + \
              && find . -type d -exec chmod 755 {} + \
              && echo '--- perms after chmod ---' \
-             && ls -la styles.css pages.css chronicles.css fonts.css app.js image-slot.js doc-page.js yt-embed.js index.html"
+             && ls -la styles.css pages.css chronicles.css fonts.css app.js consent.js image-slot.js doc-page.js yt-embed.js index.html"
 
       - name: Clean up SSH key
         if: always()
