@@ -68,6 +68,10 @@ RewriteRule ^the\-spoon\-theory/?$ https://alymelife.com/videos.html [R=301,L,NE
 RewriteRule ^category/chris\-sez/?$ https://alymelife.com/blog.html [R=301,L,NE]
 RewriteRule ^contact/?$ https://alymelife.com/index.html#contact [R=301,L,NE]
 RewriteRule ^page/2/?$ https://alymelife.com/blog.html [R=301,L,NE]
+# Old WordPress hyperthermia diary posts (numbered, e.g. /11-hyperthermia-day-before-wbht-2/,
+# /13-post-hyperthermia-first-flu/). Still getting visits in GA4 and returning 404 (2026-12-28).
+RewriteRule ^3\-current\-lyme\-recovery\-trends\-and\-my\-2\-year\-post\-hyperthermia\-update/?$ https://alymelife.com/blog-lyme-recovery-timeline.html [R=301,L,NE]
+RewriteRule ^[0-9]+[a-z]?\-(post\-)?hyperthermia\- https://alymelife.com/whole-body-hyperthermia-lyme.html [R=301,L,NE]
 RewriteRule ^category/treatment/ https://alymelife.com/whole-body-hyperthermia-lyme.html [R=301,L,NE]
 RewriteRule ^category/ https://alymelife.com/blog.html [R=301,L,NE]
 RewriteRule ^author/ https://alymelife.com/christina-carter.html [R=301,L,NE]
